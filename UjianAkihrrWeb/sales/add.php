@@ -1,0 +1,22 @@
+<div class="card">
+    <div class="card-body row">
+            <div class="card-title h3 col-8">Tambah Data Pemasukan</div>
+            <div class="col-4 mb-3">
+                <a href="?m=sales&s=view" class="btn btn-md btn-primary float-end">Kembali</a>
+            </div>
+            
+            <form action="?m=sales&s=save" method="post">
+                <div class="mb-2">
+                    <input type="number" class="form-control" name="total" placeholder="total" autofocus required>
+                </div>
+                <div class="mb-2">
+                    <input type="text" class="form-control" name="suppliers_id" placeholder="barang">
+                </div>
+               
+                <div class="mb-2">
+                    <input type="reset" class="btn btn-sm btn-danger">
+                    <input type="submit" class="btn btn-sm btn-primary" name="save" value="save">
+                </div>
+            </form>
+    </div>
+</div>
